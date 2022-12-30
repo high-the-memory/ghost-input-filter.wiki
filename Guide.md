@@ -1,0 +1,60 @@
+# Welcome to the wiki!
+This is a run-down of basic configuration steps for the various programs involved. You can skip whatever you already have configured, or perhaps this will be helpful for getting these programs working, even if you're not using the filtering plugin itself.
+
+## Logitech X56 H.O.T.A.S.
+If using Joystick Gremlin, you could completely bypass Logitech's software. But the drivers seem to be necessary/better.
+
+### Removing Logitech Drivers
+If things aren't working, or the X56 devices aren't showing up in Windows itself, sometimes you need to delete the Logitech drivers and reinstall them.
+This can be the case if you see "Driver Not Loaded" in the bottom right corner of the X56 H.O.T.A.S app (called HUD)
+- Follow the steps [here](https://support.logi.com/hc/en-us/articles/360025175874--FAQ-X56-Space-Flight-H-O-T-A-S-), under "Uninstall a Logitech controller driver"
+
+### [Re]Installing Logitech Drivers
+To set up the drivers, install the X56 H.O.T.A.S app (called HUD)
+- Download from the [support page](https://support.logi.com/hc/en-us/articles/360024844133--Downloads-X56-Space-Flight-H-O-T-A-S-), the first entry under **Windows 10**
+- Alternately, here is a [direct download link](https://download01.logi.com/web/ftp/pub/techsupport/simulation/X56_HOTAS_x64_8_0_213_0.exe) from the same page
+- Install and run
+- You should see Driver Version [XXXX] in the bottom right of the app
+
+## VJoy
+All of the physical inputs from our devices will ultimately be filtered, and only non-Ghost Inputs will be passed along to a VJoy device. The VJoy device is the joystick that your game will see.
+
+### Installing
+To set up VJoy, install the latest build that is compatible with your computer
+- Download the [latest release](https://github.com/jshafer817/vJoy/releases). There is another, newer fork that is not compatible with Windows 11 (as of January 2023)
+- Alternately, here is a [direct download link](https://github.com/jshafer817/vJoy/releases/download/v2.1.9.1/vJoySetup.exe) from the same page
+
+### Configuring
+- Click tab 1
+- Click Add Device
+- Configure that virtual device to have at least as many buttons as your device
+ - Side note: no two VJoy devices can have the exact same configuration, so you may need to set more buttons than you need to distinguish two devices
+ - Side note two: add all axes, since Joystick Gremlin doesn't always map axes 1:1... sometimes physical axis 3 = virtual axis 6 etc
+- Once satisfied, click Apply
+- Now, close the app and reopen to do the next virtual device (if needed)
+ - VJoy config seems to hang if you try to make multiple edits at once
+
+## Hid Hide
+Hid Hide ensures that our game, etc, can only see the **virtual** device, post-filtering, and not also the real joystick. This hides your real joysticks from any programs except the ones you specify
+
+### Installing
+- Download the [latest release](https://github.com/ViGEm/HidHide/releases)
+- Alternately, here is a [direct download link](https://github.com/ViGEm/HidHide/releases/download/v1.2.98.0/HidHide_1.2.98_x64.exe) from the same page
+
+### Configuring
+- Add Joystick Gremlin's .exe to the white-list on the main page
+- Switch to the Devices tab
+- Double click on each physical device
+- Check the box marked "Joystick" under that device
+- Click the "Enabled" button at the bottom of the page
+
+## Joystick Gremlin
+Joystick Gremlin will be responsible for monitoring your physical joystick, passing those inputs to the plugin (which will filter them), and remapping them onto the VJoy device(s) you configured earlier
+
+### Installing
+- Download the [latest release](https://whitemagic.github.io/JoystickGremlin/download/)
+- Alternatively, here is a [direct download link](https://github.com/WhiteMagic/JoystickGremlin/releases/download/Release_13.3/Joystick.Gremlin.R13.3.msi) from the same page
+
+### Configuring
+This is where it starts to get fun...
+
