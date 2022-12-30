@@ -25,12 +25,12 @@ To set up VJoy, install the latest build that is compatible with your computer
 - Alternately, here is a [direct download link](https://github.com/jshafer817/vJoy/releases/download/v2.1.9.1/vJoySetup.exe) from the same page
 
 ### Configuring
-- Click tab 1
-- Click Add Device
+- Click tab **1**
+- Click **Add Device**
 - Configure that virtual device to have at least as many buttons as your device
  - Side note: no two VJoy devices can have the exact same configuration, so you may need to set more buttons than you need to distinguish two devices
  - Side note two: add all axes, since Joystick Gremlin doesn't always map axes 1:1... sometimes physical axis 3 = virtual axis 6 etc
-- Once satisfied, click Apply
+- Once satisfied, click **Apply**
 - Now, close the app and reopen to do the next virtual device (if needed)
  - VJoy config seems to hang if you try to make multiple edits at once
 
@@ -43,10 +43,10 @@ Hid Hide ensures that our game, etc, can only see the **virtual** device, post-f
 
 ### Configuring
 - Add Joystick Gremlin's .exe to the white-list on the main page
-- Switch to the Devices tab
+- Switch to the **Devices** tab
 - Double click on each physical device
-- Check the box marked "Joystick" under that device
-- Click the "Enabled" button at the bottom of the page
+- Check the box marked **Joystick** under that device
+- Click the **Enabled **button at the bottom of the page
 
 ## Joystick Gremlin
 Joystick Gremlin will be responsible for monitoring your physical joystick, passing those inputs to the plugin (which will filter them), and remapping them onto the VJoy device(s) you configured earlier
@@ -55,6 +55,19 @@ Joystick Gremlin will be responsible for monitoring your physical joystick, pass
 - Download the [latest release](https://whitemagic.github.io/JoystickGremlin/download/)
 - Alternatively, here is a [direct download link](https://github.com/WhiteMagic/JoystickGremlin/releases/download/Release_13.3/Joystick.Gremlin.R13.3.msi) from the same page
 
-### Configuring
+### Calibration
+This is just a Joystick Gremlin thing, not a plugin thing, but it's a good step to take
+- Click **Tools > Calibration**
+- Select a physical device
+- Move every axis through it's full range of motion (min to max), and then recenter it
+- When all axes are completed, click **Centered** to grab those values
+- Click **Save **to make sure JG is using the whole axis range
+- Repeat with any other physical devices
+
+### Configuring the Plugin
 This is where it starts to get fun...
 
+- Download the [latest release](https://github.com/high-the-memory/ghost-input-filter/releases) of the plugin
+- Unzip and save somewhere you can find it
+- In Joystick Gremlin, go to the **Plugins **tab
+- Click **Add Plugin**
