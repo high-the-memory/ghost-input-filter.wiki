@@ -115,3 +115,10 @@ You can see real-time results from your mappings, to ensure everything is workin
       - Number of button presses allowed
       - Number of button presses blocked (ghost inputs)
       - Percentages, rates, breakdowns by button and by simultaneity (how many buttons at once were triggered)
+
+## Final Step
+Once everything is working, you just need to boot up your game and redo your mappings (since they were likely using the Physical device before, but now we want to map the VJoy device instead)
+
+Unfortunately, there's not a very easy way to do this automatically (depending on the game and your comfort level with editing the binding files yourself).
+
+After that, have fun!!
