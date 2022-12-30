@@ -30,7 +30,7 @@ To set up VJoy, install the latest build that is compatible with your computer
 - Click **Add Device**
 - Configure that virtual device to have at least as many buttons as your device
    - Side note: no two VJoy devices can have the exact same configuration, so you may need to set more buttons than you need to distinguish two devices
-   - Side note two: add all axes, since Joystick Gremlin doesn't always map axes 1:1... sometimes physical axis 3 = virtual axis 6 etc
+   - Another Side note: add all axes, since Joystick Gremlin doesn't always map axes 1:1... sometimes physical axis 3 = virtual axis 6 etc
 - Once satisfied, click **Apply**
 - Now, close the app and reopen to do the next virtual device (if needed)
    - VJoy config seems to hang if you try to make multiple edits at once
