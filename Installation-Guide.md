@@ -98,23 +98,23 @@ You can see real-time results from your mappings, to ensure everything is workin
 
 1. Input Viewer
 
-- Click **Tools > Input Viewer**
-- Select the Physical and Virtual axes/buttons/hats
-- Click and move things around to see the virtual results
-- Try clicking multiple buttons at the same time... they should not be transmitted to the VJoy device
-   - This threshold defaults to ~50ms.
-   - Button presses that are farther apart than that will be transmitted
+   - Click **Tools > Input Viewer**
+   - Select the Physical and Virtual axes/buttons/hats
+   - Click and move things around to see the virtual results
+   - Try clicking multiple buttons at the same time... they should not be transmitted to the VJoy device
+      - This threshold defaults to ~50ms.
+      - Button presses that are farther apart than that will be transmitted
 
 2. Log
 
-- Click **Tools > Log display**
-- The **User** tab will show the output from the pluging
-- Anytime a ghost input is detected and blocked, it will be logged here
-- Any time you want, hit F8 (by default) to generate a summary
-   - This shows an overview for each device, including:
-      - Number of button presses allowed
-      - Number of button presses blocked (ghost inputs)
-      - Percentages, rates, breakdowns by button and by simultaneity (how many buttons at once were triggered)
+   - Click **Tools > Log display**
+   - The **User** tab will show the output from the pluging
+   - Anytime a ghost input is detected and blocked, it will be logged here
+   - Any time you want, hit F8 (by default) to generate a summary
+      - This shows an overview for each device, including:
+         - Number of button presses allowed
+         - Number of button presses blocked (ghost inputs)
+         - Percentages, rates, breakdowns by button and by simultaneity (how many buttons at once were triggered)
 
 ## Final Step
 Once everything is working, you just need to boot up your game and redo your mappings (since they were likely using the Physical device before, but now we want to map the VJoy device instead)
