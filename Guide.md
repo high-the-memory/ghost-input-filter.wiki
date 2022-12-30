@@ -6,6 +6,7 @@ If using Joystick Gremlin, you could completely bypass Logitech's software. But 
 
 ### Removing Logitech Drivers
 If things aren't working, or the X56 devices aren't showing up in Windows itself, sometimes you need to delete the Logitech drivers and reinstall them.
+
 This can be the case if you see "Driver Not Loaded" in the bottom right corner of the X56 H.O.T.A.S app (called HUD)
 - Follow the steps [here](https://support.logi.com/hc/en-us/articles/360025175874--FAQ-X56-Space-Flight-H-O-T-A-S-), under "Uninstall a Logitech controller driver"
 
@@ -46,7 +47,7 @@ Hid Hide ensures that our game, etc, can only see the **virtual** device, post-f
 - Switch to the **Devices** tab
 - Double click on each physical device
 - Check the box marked **Joystick** under that device
-- Click the **Enabled **button at the bottom of the page
+- Click the **Enabled** button at the bottom of the page
 
 ## Joystick Gremlin
 Joystick Gremlin will be responsible for monitoring your physical joystick, passing those inputs to the plugin (which will filter them), and remapping them onto the VJoy device(s) you configured earlier
@@ -61,13 +62,50 @@ This is just a Joystick Gremlin thing, not a plugin thing, but it's a good step 
 - Select a physical device
 - Move every axis through it's full range of motion (min to max), and then recenter it
 - When all axes are completed, click **Centered** to grab those values
-- Click **Save **to make sure JG is using the whole axis range
+- Click **Save** to make sure JG is using the whole axis range
 - Repeat with any other physical devices
 
-### Configuring the Plugin
-This is where it starts to get fun...
-
+### Installing the Plugin
 - Download the [latest release](https://github.com/high-the-memory/ghost-input-filter/releases) of the plugin
 - Unzip and save somewhere you can find it
-- In Joystick Gremlin, go to the **Plugins **tab
+- In Joystick Gremlin, go to the **Plugins** tab
 - Click **Add Plugin**
+- Navigate to and add **ghost-input-filter.py**
+
+### Configuring the Plugin
+This is where the fun begins...
+- Click the **Gear** icon on the default instance
+- Enter a label for the device ("Stick","Throttle",etc)
+- Enter the GUIDs for the Physical and Virtual device
+ - Click **Tools > Device Information**
+ - Triple click the **GUID** for the physical device you want
+ - Copy and Paste into the **Physical Device GUID** form
+  - Should be of the format:  {EA5A1C90-8616-11ED-8002-444553540000}
+ - Repeat with the **Virtual Device GUID** that you want to map to
+The other options should work as default, but you can hover over their labels to see a description of what they do
+#### Note
+Out of the box, this plugin will map all of your buttons, axes, and hats to VJoy devices. This is similar to Joystick Gremlin's 1:1 Mapping preset
+
+If you want to map axes or hats yourself using the Joystick Gremlin GUI (for example, so you can apply your own Response Curves, etc)
+- Deselect **Axis Remapping Enabled?** or **Hat Remapping Enabled?** as needed
+
+Also: Any time you change settings for the plugin, you need to **Disable and Reenable** Joystick Gremlin for the new settings to take effect
+
+### Monitoring
+You can see real-time results from your mappings, to ensure everything is working correctly.
+1. Input Viewer
+- Click **Tools > Input Viewer**
+- Select the Physical and Virtual axes/buttons/hats
+- Click and move things around to see the virtual results
+- Try clicking multiple buttons at the same time... they should not be transmitted to the VJoy device
+ - This threshold defaults to ~50ms.
+ - Button presses that are farther apart than that will be transmitted
+2. Log
+- Click **Tools > Log display**
+- The **User** tab will show the output from the pluging
+- Anytime a ghost input is detected and blocked, it will be logged here
+- Any time you want, hit F8 (by default) to generate a summary
+ - This shows an overview for each device, including:
+  - Number of button presses allowed
+  - Number of button presses blocked (ghost inputs)
+  - Percentages, rates, breakdowns by button and by simultaneity (how many buttons at once were triggered)
