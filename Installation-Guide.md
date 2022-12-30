@@ -1,6 +1,6 @@
 This is a run-down of basic configuration steps for the various programs involved. You can skip whatever you already have configured, or perhaps this will be helpful for getting these programs working, even if you're not using the filtering plugin itself.
 
-# Logitech Drivers/Software
+# Logitech Drivers
 If using Joystick Gremlin, you could completely bypass Logitech's software. But the drivers seem to be necessary/better.
 
 ## Removing Logitech Drivers
