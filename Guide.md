@@ -29,11 +29,11 @@ To set up VJoy, install the latest build that is compatible with your computer
 - Click tab **1**
 - Click **Add Device**
 - Configure that virtual device to have at least as many buttons as your device
- - Side note: no two VJoy devices can have the exact same configuration, so you may need to set more buttons than you need to distinguish two devices
- - Side note two: add all axes, since Joystick Gremlin doesn't always map axes 1:1... sometimes physical axis 3 = virtual axis 6 etc
+   - Side note: no two VJoy devices can have the exact same configuration, so you may need to set more buttons than you need to distinguish two devices
+   - Side note two: add all axes, since Joystick Gremlin doesn't always map axes 1:1... sometimes physical axis 3 = virtual axis 6 etc
 - Once satisfied, click **Apply**
 - Now, close the app and reopen to do the next virtual device (if needed)
- - VJoy config seems to hang if you try to make multiple edits at once
+   - VJoy config seems to hang if you try to make multiple edits at once
 
 ## Hid Hide
 Hid Hide ensures that our game, etc, can only see the **virtual** device, post-filtering, and not also the real joystick. This hides your real joysticks from any programs except the ones you specify
@@ -77,11 +77,11 @@ This is where the fun begins...
 - Click the **Gear** icon on the default instance
 - Enter a label for the device ("Stick","Throttle",etc)
 - Enter the GUIDs for the Physical and Virtual device
- - Click **Tools > Device Information**
- - Triple click the **GUID** for the physical device you want
- - Copy and Paste into the **Physical Device GUID** form
-  - Should be of the format:  {EA5A1C90-8616-11ED-8002-444553540000}
- - Repeat with the **Virtual Device GUID** that you want to map to
+   - Click **Tools > Device Information**
+   - Triple click the **GUID** for the physical device you want
+   - Copy and Paste into the **Physical Device GUID** form
+      - Should be of the format:  {EA5A1C90-8616-11ED-8002-444553540000}
+   - Repeat with the **Virtual Device GUID** that you want to map to
 The other options should work as default, but you can hover over their labels to see a description of what they do
 
 #### Notes
@@ -95,19 +95,23 @@ Also, any time you change settings for the plugin:
 
 ### Monitoring
 You can see real-time results from your mappings, to ensure everything is working correctly.
+
 1. Input Viewer
+
 - Click **Tools > Input Viewer**
 - Select the Physical and Virtual axes/buttons/hats
 - Click and move things around to see the virtual results
 - Try clicking multiple buttons at the same time... they should not be transmitted to the VJoy device
- - This threshold defaults to ~50ms.
- - Button presses that are farther apart than that will be transmitted
+   - This threshold defaults to ~50ms.
+   - Button presses that are farther apart than that will be transmitted
+
 2. Log
+
 - Click **Tools > Log display**
 - The **User** tab will show the output from the pluging
 - Anytime a ghost input is detected and blocked, it will be logged here
 - Any time you want, hit F8 (by default) to generate a summary
- - This shows an overview for each device, including:
-  - Number of button presses allowed
-  - Number of button presses blocked (ghost inputs)
-  - Percentages, rates, breakdowns by button and by simultaneity (how many buttons at once were triggered)
+   - This shows an overview for each device, including:
+      - Number of button presses allowed
+      - Number of button presses blocked (ghost inputs)
+      - Percentages, rates, breakdowns by button and by simultaneity (how many buttons at once were triggered)
