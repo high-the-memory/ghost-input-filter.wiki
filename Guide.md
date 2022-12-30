@@ -20,12 +20,12 @@ To set up the drivers, install the X56 H.O.T.A.S app (called HUD)
 ## VJoy
 All of the physical inputs from our devices will ultimately be filtered, and only non-Ghost Inputs will be passed along to a VJoy device. The VJoy device is the joystick that your game will see.
 
-### Installing
+### Installation
 To set up VJoy, install the latest build that is compatible with your computer
 - Download the [latest release](https://github.com/jshafer817/vJoy/releases). There is another, newer fork that is not compatible with Windows 11 (as of January 2023)
 - Alternately, here is a [direct download link](https://github.com/jshafer817/vJoy/releases/download/v2.1.9.1/vJoySetup.exe) from the same page
 
-### Configuring
+### Configuration
 - Click tab **1**
 - Click **Add Device**
 - Configure that virtual device to have at least as many buttons as your device
@@ -38,11 +38,11 @@ To set up VJoy, install the latest build that is compatible with your computer
 ## Hid Hide
 Hid Hide ensures that our game, etc, can only see the **virtual** device, post-filtering, and not also the real joystick. This hides your real joysticks from any programs except the ones you specify
 
-### Installing
+### Installation
 - Download the [latest release](https://github.com/ViGEm/HidHide/releases)
 - Alternately, here is a [direct download link](https://github.com/ViGEm/HidHide/releases/download/v1.2.98.0/HidHide_1.2.98_x64.exe) from the same page
 
-### Configuring
+### Configuration
 - Add Joystick Gremlin's .exe to the white-list on the main page
 - Switch to the **Devices** tab
 - Double click on each physical device
@@ -52,7 +52,7 @@ Hid Hide ensures that our game, etc, can only see the **virtual** device, post-f
 ## Joystick Gremlin
 Joystick Gremlin will be responsible for monitoring your physical joystick, passing those inputs to the plugin (which will filter them), and remapping them onto the VJoy device(s) you configured earlier
 
-### Installing
+### Installation
 - Download the [latest release](https://whitemagic.github.io/JoystickGremlin/download/)
 - Alternatively, here is a [direct download link](https://github.com/WhiteMagic/JoystickGremlin/releases/download/Release_13.3/Joystick.Gremlin.R13.3.msi) from the same page
 
