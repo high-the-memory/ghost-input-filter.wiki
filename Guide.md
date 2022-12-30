@@ -83,13 +83,15 @@ This is where the fun begins...
   - Should be of the format:  {EA5A1C90-8616-11ED-8002-444553540000}
  - Repeat with the **Virtual Device GUID** that you want to map to
 The other options should work as default, but you can hover over their labels to see a description of what they do
-#### Note
+
+#### Notes
 Out of the box, this plugin will map all of your buttons, axes, and hats to VJoy devices. This is similar to Joystick Gremlin's 1:1 Mapping preset
 
 If you want to map axes or hats yourself using the Joystick Gremlin GUI (for example, so you can apply your own Response Curves, etc)
 - Deselect **Axis Remapping Enabled?** or **Hat Remapping Enabled?** as needed
 
-Also: Any time you change settings for the plugin, you need to **Disable and Reenable** Joystick Gremlin for the new settings to take effect
+Also, any time you change settings for the plugin:
+- **Disable and Reenable** Joystick Gremlin for the new settings to take effect
 
 ### Monitoring
 You can see real-time results from your mappings, to ensure everything is working correctly.
