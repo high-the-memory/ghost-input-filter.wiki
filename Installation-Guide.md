@@ -12,7 +12,7 @@ This can be the case if you see "Driver Not Loaded" in the bottom right corner o
 ![Screenshot 2023-01-02 180621](https://user-images.githubusercontent.com/31272090/210283805-1b8e5a42-e2cf-46f3-b0fc-d7a387670cd3.png)
 
 ## [Re]Installing Logitech Drivers
-To set up the drivers, install the X56 H.O.T.A.S app (called HUD)
+To set up the drivers, install the **X56 H.O.T.A.S** app (HUD.exe)
 - Download from the [support page](https://support.logi.com/hc/en-us/articles/360024844133--Downloads-X56-Space-Flight-H-O-T-A-S-), the first entry under **Windows 10**
 - Alternately, here is a [direct download link](https://download01.logi.com/web/ftp/pub/techsupport/simulation/X56_HOTAS_x64_8_0_213_0.exe) from the same page
 - Install and run
@@ -27,6 +27,7 @@ To set up VJoy, install the latest build that is compatible with your computer
 - Alternately, here is a [direct download link](https://github.com/jshafer817/vJoy/releases/download/v2.1.9.1/vJoySetup.exe) from the same page
 
 ## Configuration
+- Open the app called **Configure vJoy**
 - Click tab **1**
 - Click **Add Device**
 - Configure that virtual device to have at least as many buttons as your device
@@ -50,6 +51,7 @@ Hid Hide ensures that our game, etc, can only see the **virtual** device, post-f
 - Alternately, here is a [direct download link](https://github.com/ViGEm/HidHide/releases/download/v1.2.98.0/HidHide_1.2.98_x64.exe) from the same page
 
 ## Configuration
+- Open the app called **HidHide Configuration Client**
 - Add Joystick Gremlin's .exe to the white-list on the main page
 - Switch to the **Devices** tab
 - Double click on each physical device
