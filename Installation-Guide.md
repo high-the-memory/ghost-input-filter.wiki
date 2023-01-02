@@ -9,6 +9,8 @@ If things aren't working, or the X56 devices aren't showing up in Windows itself
 This can be the case if you see "Driver Not Loaded" in the bottom right corner of the X56 H.O.T.A.S app (called HUD)
 - Follow the steps [here](https://support.logi.com/hc/en-us/articles/360025175874--FAQ-X56-Space-Flight-H-O-T-A-S-), under "Uninstall a Logitech controller driver"
 
+![Screenshot 2023-01-02 180621](https://user-images.githubusercontent.com/31272090/210283805-1b8e5a42-e2cf-46f3-b0fc-d7a387670cd3.png)
+
 ## [Re]Installing Logitech Drivers
 To set up the drivers, install the X56 H.O.T.A.S app (called HUD)
 - Download from the [support page](https://support.logi.com/hc/en-us/articles/360024844133--Downloads-X56-Space-Flight-H-O-T-A-S-), the first entry under **Windows 10**
@@ -34,6 +36,12 @@ To set up VJoy, install the latest build that is compatible with your computer
 - Now, close the app and reopen to do the next virtual device (if needed)
    - VJoy config seems to hang if you try to make multiple edits at once
 
+![Screenshot 2023-01-02 175045](https://user-images.githubusercontent.com/31272090/210283031-134b375c-a2f1-4285-a830-8f2efd3958d4.png)
+![Screenshot 2023-01-02 175142](https://user-images.githubusercontent.com/31272090/210283098-c5599a28-3778-41eb-b3ac-7e568d2e9932.png)
+![Screenshot 2023-01-02 175152](https://user-images.githubusercontent.com/31272090/210283101-d27403d4-43d3-45dd-8e55-3c6bead789cb.png)
+![Screenshot 2023-01-02 175200](https://user-images.githubusercontent.com/31272090/210283106-b993736e-1af7-4f36-9b1d-67cdc801893e.png)
+
+
 # Hid Hide
 Hid Hide ensures that our game, etc, can only see the **virtual** device, post-filtering, and not also the real joystick. This hides your real joysticks from any programs except the ones you specify
 
@@ -47,6 +55,10 @@ Hid Hide ensures that our game, etc, can only see the **virtual** device, post-f
 - Double click on each physical device
 - Check the box marked **Joystick** under that device
 - Click the **Enabled** button at the bottom of the page
+
+
+![Screenshot 2023-01-02 175319](https://user-images.githubusercontent.com/31272090/210283186-969a7c3d-43be-41f0-af7a-b2a5d9059e8b.png)
+![Screenshot 2023-01-02 175345](https://user-images.githubusercontent.com/31272090/210283188-c4e14614-1f75-46c2-99c4-3edb0af14b33.png)
 
 # Joystick Gremlin
 Joystick Gremlin will be responsible for monitoring your physical joystick, passing those inputs to the plugin (which will filter them), and remapping them onto the VJoy device(s) you configured earlier
@@ -64,6 +76,8 @@ This is just a Joystick Gremlin thing, not a plugin thing, but it's a good step 
 - Click **Save** to make sure JG is using the whole axis range
 - Repeat with any other physical devices
 
+![Screenshot 2023-01-02 175520](https://user-images.githubusercontent.com/31272090/210283622-8fd018a5-f4c6-4529-9c54-67a778a892aa.png)
+
 ## Installing the Plugin
 - Download the [latest release](https://github.com/high-the-memory/ghost-input-filter/releases) of the plugin
 - Unzip and save somewhere you can find it
@@ -74,14 +88,13 @@ This is just a Joystick Gremlin thing, not a plugin thing, but it's a good step 
 ## Configuring the Plugin
 This is where the fun begins...
 - Click the **Gear** icon on the default instance
-- Enter a label for the device ("Stick","Throttle",etc)
-- Enter the GUIDs for the Physical and Virtual device
-   - Click **Tools > Device Information**
-   - Triple click the **GUID** for the physical device you want
-   - Copy and Paste into the **Physical Device GUID** form
-      - Should be of the format:  {EA5A1C90-8616-11ED-8002-444553540000}
-   - Repeat with the **Virtual Device GUID** that you want to map to
+- For each Physical-Device-to-Virtual-Device-Remapping that you want:
+   - Set the desired Profile Mode to which this remapping should apply
+   - Click the **Press** button
+   - Move an axis/button/hat on the physical device
 The other options should work as default, but you can hover over their labels to see a description of what they do
+
+![Screenshot 2023-01-02 175920](https://user-images.githubusercontent.com/31272090/210283635-df01261a-14a1-4e0c-838c-2c2d9023d27d.png)
 
 ### Notes
 Out of the box, this plugin will map all of your buttons, axes, and hats to VJoy devices. This is similar to Joystick Gremlin's 1:1 Mapping preset
@@ -109,6 +122,8 @@ You can see real-time results from your mappings, to ensure everything is workin
       - This threshold defaults to ~50ms.
       - Button presses that are farther apart than that will be transmitted
 
+![Screenshot 2023-01-02 180147](https://user-images.githubusercontent.com/31272090/210283644-a5bce0d2-58fe-43d7-9af3-2753b480e0e8.png)
+
 2. Log
 
    - Click **Tools > Log display**
@@ -119,6 +134,8 @@ You can see real-time results from your mappings, to ensure everything is workin
          - Number of button presses allowed
          - Number of button presses blocked (ghost inputs)
          - Percentages, rates, breakdowns by button and by simultaneity (how many buttons at once were triggered)
+
+![Screenshot 2023-01-02 180444](https://user-images.githubusercontent.com/31272090/210283740-a03b9954-bd7d-49f7-9cda-a0b6b966bcfb.png)
 
 # Final Step
 Once everything is working, you just need to boot up your game and redo your mappings (since they were likely using the Physical device before, but now we want to map the VJoy device instead)
