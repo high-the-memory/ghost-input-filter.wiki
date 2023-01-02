@@ -8,7 +8,7 @@ If things aren't working, or the X56 devices aren't showing up in Windows itself
 
 This can be the case if you see "Driver Not Loaded" in the bottom right corner of the X56 H.O.T.A.S app (called HUD)
 - Follow the steps [here](https://support.logi.com/hc/en-us/articles/360025175874--FAQ-X56-Space-Flight-H-O-T-A-S-), under "Uninstall a Logitech controller driver"
-- **NOTE:** HidHide will also prevent Windows and the X56 H.O.T.A.S app from seeing the devices, so make sure it's disabled if you're checking this. You might be fine and not need to uninstall!
+- **NOTE:** HidHide will also prevent Windows and the X56 H.O.T.A.S app from seeing the devices, so make sure it's disabled/not installed yet, if you're checking this. You might be fine and not need to uninstall!
 
 ![Screenshot 2023-01-02 180621](https://user-images.githubusercontent.com/31272090/210283805-1b8e5a42-e2cf-46f3-b0fc-d7a387670cd3.png)
 
