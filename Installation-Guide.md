@@ -18,11 +18,11 @@ To set up the drivers, install the **X56 H.O.T.A.S** app (HUD.exe)
 - Install and run
 - You should see Driver Version [XXXX] in the bottom right of the app
 
-# VJoy
-All of the physical inputs from our devices will ultimately be filtered, and only non-Ghost Inputs will be passed along to a VJoy device. The VJoy device is the joystick that your game will see.
+# vJoy
+All of the physical inputs from our devices will ultimately be filtered, and only non-Ghost Inputs will be passed along to a vJoy device. The vJoy device is the joystick that your game will see.
 
 ## Installation
-To set up VJoy, install the latest build that is compatible with your computer
+To set up vJoy, install the latest build that is compatible with your computer
 - Download the [latest release](https://github.com/jshafer817/vJoy/releases). There is another, newer fork that is not compatible with Windows 11 (as of January 2023)
 - Alternately, here is a [direct download link](https://github.com/jshafer817/vJoy/releases/download/v2.1.9.1/vJoySetup.exe) from the same page
 
@@ -31,11 +31,11 @@ To set up VJoy, install the latest build that is compatible with your computer
 - Click tab **1**
 - Click **Add Device**
 - Configure that virtual device to have at least as many buttons as your device
-   - Side note: no two VJoy devices can have the exact same configuration, so you may need to set more buttons than you need to distinguish two devices
+   - Side note: no two vJoy devices can have the exact same configuration, so you may need to set more buttons than you need to distinguish two devices
    - Another Side note: add all axes, since Joystick Gremlin doesn't always map axes 1:1... sometimes physical axis 3 = virtual axis 6 etc
 - Once satisfied, click **Apply**
 - Now, close the app and reopen to do the next virtual device (if needed)
-   - VJoy config seems to hang if you try to make multiple edits at once
+   - vJoy config seems to hang if you try to make multiple edits at once
 
 ![Screenshot 2023-01-02 175045](https://user-images.githubusercontent.com/31272090/210283031-134b375c-a2f1-4285-a830-8f2efd3958d4.png)
 ![Screenshot 2023-01-02 175142](https://user-images.githubusercontent.com/31272090/210283098-c5599a28-3778-41eb-b3ac-7e568d2e9932.png)
@@ -63,7 +63,7 @@ Hid Hide ensures that our game, etc, can only see the **virtual** device, post-f
 ![Screenshot 2023-01-02 175345](https://user-images.githubusercontent.com/31272090/210283188-c4e14614-1f75-46c2-99c4-3edb0af14b33.png)
 
 # Joystick Gremlin
-Joystick Gremlin will be responsible for monitoring your physical joystick, passing those inputs to the plugin (which will filter them), and remapping them onto the VJoy device(s) you configured earlier
+Joystick Gremlin will be responsible for monitoring your physical joystick, passing those inputs to the plugin (which will filter them), and remapping them onto the vJoy device(s) you configured earlier
 
 ## Installation
 - Download the [latest release](https://whitemagic.github.io/JoystickGremlin/download/)
@@ -99,7 +99,7 @@ The other options should work as default, but you can hover over their labels to
 ![Screenshot 2023-01-02 175920](https://user-images.githubusercontent.com/31272090/210283635-df01261a-14a1-4e0c-838c-2c2d9023d27d.png)
 
 ### Notes
-Out of the box, this plugin will map all of your buttons, axes, and hats to VJoy devices. This is similar to Joystick Gremlin's 1:1 Mapping preset
+Out of the box, this plugin will map all of your buttons, axes, and hats to vJoy devices. This is similar to Joystick Gremlin's 1:1 Mapping preset
 
 If you want to map axes or hats yourself using the Joystick Gremlin GUI (for example, so you can apply your own Response Curves, etc)
 - Deselect **Axis Remapping Enabled?** or **Hat Remapping Enabled?** as needed
@@ -120,7 +120,7 @@ You can see real-time results from your mappings, to ensure everything is workin
    - Click **Tools > Input Viewer**
    - Select the Physical and Virtual axes/buttons/hats
    - Click and move things around to see the virtual results
-   - Try clicking multiple buttons at the same time... they should not be transmitted to the VJoy device
+   - Try clicking multiple buttons at the same time... they should not be transmitted to the vJoy device
       - This threshold defaults to ~50ms.
       - Button presses that are farther apart than that will be transmitted
 
@@ -140,7 +140,7 @@ You can see real-time results from your mappings, to ensure everything is workin
 ![Screenshot 2023-01-02 180444](https://user-images.githubusercontent.com/31272090/210283740-a03b9954-bd7d-49f7-9cda-a0b6b966bcfb.png)
 
 # Final Step
-Once everything is working, you just need to boot up your game and redo your mappings (since they were likely using the Physical device before, but now we want to map the VJoy device instead)
+Once everything is working, you just need to boot up your game and redo your mappings (since they were likely using the Physical device before, but now we want to map the vJoy device instead)
 
 Unfortunately, there's not a very easy way to do this automatically (depending on the game and your comfort level with editing the binding files yourself).
 
